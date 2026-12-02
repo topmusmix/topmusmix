@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi 👋
 
-<!--
-**topmusmix/topmusmix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Marketer · FMCG · AI agents & automation** | Tajikistan
 
-Here are some ideas to get you started:
+I build practical AI tools and apps for trade, e-commerce and marketing in Central Asia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+
+FMCG, trade and digital marketing · AI agents and workflow automation · Internal business apps and e-commerce · AI-driven creative and video
+
+## Currently
+
+Building automation tools and learning in public. Repositories will appear here as projects go live.
